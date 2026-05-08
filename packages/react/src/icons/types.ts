@@ -1,1 +1,3 @@
-export type IconName = 'close' | 'search' | 'menu' | 'shield' | 'star';
+import type { IconName } from './icon-paths';
+
+export type { IconName };

@@ -21,23 +21,31 @@ In both frameworks, import the shared CSS variables from `@wizardui/tokens` so t
 ```css
 /* styles.css */
 @import "@wizardui/tokens/dist/tokens.css";
+@import "@wizardui/tokens/dist/themes.css";
 ```
+
+### Theme fallback
+
+Use `data-wizard-theme="hogwarts"` to apply the neutral fallback theme when a house-specific variant is not selected.
 
 ## React Usage
 
 ```tsx
 import React from 'react';
-import { Button, Card, Input, Badge } from '@wizardui/react';
+import { Badge, Button, Card, Icon, Input, Text } from '@wizardui/react';
 import '@wizardui/tokens/dist/tokens.css';
+import '@wizardui/tokens/dist/themes.css';
 
 export function App() {
   return (
     <div data-wizard-theme="gryffindor">
       <Card>
-        <h1>WizardUI</h1>
+        <Text size="lg">WizardUI</Text>
         <Badge variant="gryffindor">Gryffindor</Badge>
         <Input size="md" placeholder="Spell name" />
-        <Button variant="gryffindor">Cast Spell</Button>
+        <Button variant="gryffindor">
+          Cast Spell <Icon name="star" size="small" />
+        </Button>
       </Card>
     </div>
   );
@@ -48,20 +56,36 @@ export function App() {
 
 ```ts
 import { Component } from '@angular/core';
-import { WizardButtonComponent, WizardCardComponent, WizardInputComponent, WizardBadgeComponent } from '@wizardui/angular';
+import {
+  WizardBadgeComponent,
+  WizardButtonComponent,
+  WizardCardComponent,
+  WizardInputComponent,
+  WizardTextComponent,
+  WizardIconComponent,
+} from '@wizardui/angular';
 import '@wizardui/tokens/dist/tokens.css';
+import '@wizardui/tokens/dist/themes.css';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [WizardButtonComponent, WizardCardComponent, WizardInputComponent, WizardBadgeComponent],
+  imports: [
+    WizardButtonComponent,
+    WizardCardComponent,
+    WizardInputComponent,
+    WizardBadgeComponent,
+    WizardTextComponent,
+    WizardIconComponent,
+  ],
   template: `
     <div data-wizard-theme="gryffindor">
       <wizard-card>
-        <h1>WizardUI</h1>
+        <wizard-text size="lg">WizardUI</wizard-text>
         <wizard-badge variant="gryffindor">Gryffindor</wizard-badge>
         <wizard-input size="md" placeholder="Spell name"></wizard-input>
         <wizard-button variant="gryffindor">Cast Spell</wizard-button>
+        <wiz-icon name="star" size="small"></wiz-icon>
       </wizard-card>
     </div>
   `,

@@ -1,3 +1,5 @@
-export type IconName = 'close' | 'search' | 'menu' | 'shield' | 'star';
+import { iconList, iconPaths } from './icon-paths';
 
-export const iconList: IconName[] = ['close', 'search', 'menu', 'shield', 'star'];
+export type IconName = keyof typeof iconPaths;
+
+export { iconList, iconPaths };

@@ -9,9 +9,9 @@ export interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
 }
 
 export const Badge: React.FC<BadgeProps> = ({ variant = 'hogwarts', tone = 'primary', className, children, ...props }) => {
-  const classes = ['wizard-badge', `wizard-size-sm`, className].filter(Boolean).join(' ');
+  const classes = ['wizard-badge', `wizard-size-sm`, `wizard-tone-${tone}`, className].filter(Boolean).join(' ');
   return (
-    <span data-wizard-theme={variant} className={classes} {...props}>
+    <span data-wizard-theme={variant} data-tone={tone} className={classes} {...props}>
       {children}
     </span>
   );

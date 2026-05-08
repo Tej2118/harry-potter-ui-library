@@ -30,7 +30,7 @@ description: "Task list for WizardUI Themed Component Library implementation"
 - [X] T008 Define shared CSS custom property token contract in `packages/tokens/src/tokens.css` and `packages/tokens/src/index.ts`
 - [X] T009 [P] Implement house theme palettes and dark mode overrides in `packages/tokens/src/themes.css`
 - [X] T010 [P] Add font-face delivery with subsetting and `font-display: swap` in `packages/fonts/src/fonts.css` and expose from `@wizardui/fonts` as a required shared package
-- [ ] T011 [P] Implement SVG optimization pipeline and typed SVG export configuration in `packages/react/src/icons/`, `packages/angular/src/icons/`, and `svgo.config.js`
+- [X] T011 [P] Implement SVG optimization pipeline and typed SVG export configuration in `packages/react/src/icons/`, `packages/angular/src/icons/`, and `svgo.config.js`
 - [X] T012 Create shared component API contract documentation in `specs/001-wizardui-themed-components/contracts/component-api.md`
 - [X] T013 Implement React package skeleton with package entry points in `packages/react/src/index.ts` and `packages/react/package.json`
 - [X] T014 Implement Angular package skeleton using standalone components and signals in `packages/angular/src/index.ts` and `packages/angular/package.json`
@@ -68,12 +68,12 @@ description: "Task list for WizardUI Themed Component Library implementation"
 
 **Independent Test**: Verify API parity with shared contract tests and confirm the same theme props render equivalent outcomes in both frameworks.
 
-- [ ] T031 [US2] Create shared API parity tests for React props and Angular `@Input()` names in `tests/shared/component-parity.test.ts`
+- [X] T031 [US2] Create shared API parity tests for React props and Angular `@Input()` names in `tests/shared/component-parity.test.ts`
 - [X] T032 [US2] Document theme variant, size, disabled, and loading contracts in `specs/001-wizardui-themed-components/contracts/component-api.md`
 - [X] T033 [US2] Add React package exports and Angular package exports to maintain separate runtime boundaries in `packages/react/src/index.ts` and `packages/angular/src/index.ts`
-- [ ] T034 [US2] Create React and Angular Storybook stories that demonstrate equivalent component APIs in `.storybook/` and `packages/react/.storybook/`, `packages/angular/.storybook/`
-- [ ] T035 [US2] Implement shared theme token import and usage for both packages in `packages/react/src/styles/` and `packages/angular/src/styles/`
-- [ ] T036 [US2] Expand `specs/001-wizardui-themed-components/quickstart.md` with both React and Angular examples
+- [X] T034 [US2] Create React and Angular Storybook stories that demonstrate equivalent component APIs in `.storybook/` and `packages/react/.storybook/`, `packages/angular/.storybook/`
+- [X] T035 [US2] Implement shared theme token import and usage for both packages in `packages/react/src/styles/` and `packages/angular/src/styles/`
+- [X] T036 [US2] Expand `specs/001-wizardui-themed-components/quickstart.md` with both React and Angular examples
 
 ---
 
@@ -88,8 +88,8 @@ description: "Task list for WizardUI Themed Component Library implementation"
 - [ ] T039 [US3] Add axe-core accessibility tests for core components in `tests/react/axe/` and `tests/angular/axe/`
 - [ ] T040 [US3] Validate WCAG 2.1 AA color contrast for token palettes in `packages/tokens/src/themes.css`
 - [ ] T041 [US3] Add Chromatic visual regression configuration in `.storybook/main.js` and package CI workflows
-- [ ] T042 [US3] Implement neutral `hogwarts` fallback theme support in both packages and document it in `specs/001-wizardui-themed-components/contracts/component-api.md`
-- [ ] T043 [US3] Add magical motion token references and transitions to component styles in `packages/tokens/src/motion.css`
+- [X] T042 [US3] Implement neutral `hogwarts` fallback theme support in both packages and document it in `specs/001-wizardui-themed-components/contracts/component-api.md`
+- [X] T043 [US3] Add magical motion token references and transitions to component styles in `packages/tokens/src/motion.css`
 
 ---
 
@@ -100,7 +100,7 @@ description: "Task list for WizardUI Themed Component Library implementation"
 - [ ] T044 [P] [Polish] Write package README content for `packages/tokens`, `packages/react`, and `packages/angular`
 - [ ] T045 [P] [Polish] Run bundle size analysis for base primitives and record results in `packages/react/README.md` and `packages/angular/README.md`
 - [ ] T046 [Polish] Audit API parity drift and ensure all component prop names match across frameworks
-- [ ] T047 [Polish] Review and finalize `specs/001-wizardui-themed-components/quickstart.md`, `research.md`, and `contracts/component-api.md`
+- [X] T047 [Polish] Review and finalize `specs/001-wizardui-themed-components/quickstart.md`, `research.md`, and `contracts/component-api.md`
 - [ ] T048 [P] [Polish] Add final CI checks and gating for accessibility, visual regression, and 90% coverage in `.github/workflows/`
 
 ---

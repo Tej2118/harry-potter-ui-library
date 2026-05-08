@@ -50,6 +50,7 @@ The token package exports CSS custom properties that must be consumed by both fr
 - House themes must be available via the `variant` contract.
 - Dark mode support must be implemented by CSS custom properties and media queries.
 - Neutral default theme `hogwarts` must be available with the same contract.
+- `hogwarts` serves as the neutral fallback theme when a house variant is not selected.
 
 ## SVG Asset Contract
 

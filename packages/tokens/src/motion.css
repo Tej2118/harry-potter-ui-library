@@ -1,0 +1,5 @@
+:root {
+  --wizard-motion-duration-short: 180ms;
+  --wizard-motion-duration-medium: 320ms;
+  --wizard-motion-easing-magical: cubic-bezier(0.22, 1, 0.36, 1);
+}

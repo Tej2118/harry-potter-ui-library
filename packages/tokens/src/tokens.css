@@ -1,3 +1,5 @@
+@import "./motion.css";
+
 :root {
   --wizard-font-display: 'Cinzel', serif;
   --wizard-font-body: 'Cormorant Garamond', serif;
@@ -17,7 +19,4 @@
   --wizard-control-height-sm: 2rem;
   --wizard-control-height-md: 2.5rem;
   --wizard-control-height-lg: 3rem;
-  --wizard-motion-duration-short: 180ms;
-  --wizard-motion-duration-medium: 320ms;
-  --wizard-motion-easing-magical: cubic-bezier(0.22, 1, 0.36, 1);
 }
