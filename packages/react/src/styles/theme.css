@@ -1,0 +1,9 @@
+:root {
+  font-family: var(--wizard-font-body);
+}
+
+.wizard-button {
+  font-family: var(--wizard-font-display);
+  padding: var(--wizard-spacing-md);
+  border-radius: var(--wizard-radius);
+}

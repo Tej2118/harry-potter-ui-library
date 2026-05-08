@@ -1,0 +1,192 @@
+:root {
+  --wizard-font-size-sm: 0.875rem;
+  --wizard-font-size-md: 1rem;
+  --wizard-font-size-lg: 1.125rem;
+  --wizard-control-height-sm: 2rem;
+  --wizard-control-height-md: 2.5rem;
+  --wizard-control-height-lg: 3rem;
+  font-family: var(--wizard-font-body), system-ui, sans-serif;
+  color: var(--wizard-color-text);
+  background: var(--wizard-color-bg);
+}
+
+.wizard-button,
+.wizard-input,
+.wizard-card,
+.wizard-badge,
+.wizard-text,
+.wizard-toast,
+.wizard-drawer,
+.wizard-data-table {
+  font-family: inherit;
+}
+
+.wizard-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: var(--wizard-control-height-md);
+  padding: 0.75rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: var(--wizard-radius);
+  background: var(--wizard-color-primary);
+  color: #fff;
+  cursor: pointer;
+  transition: transform var(--wizard-motion-duration-short) var(--wizard-motion-easing-magical), box-shadow var(--wizard-motion-duration-short) var(--wizard-motion-easing-magical), background var(--wizard-motion-duration-short) var(--wizard-motion-easing-magical);
+}
+
+.wizard-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: var(--wizard-shadow);
+}
+
+.wizard-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.wizard-input {
+  width: 100%;
+  min-height: var(--wizard-control-height-md);
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(44, 34, 30, 0.15);
+  border-radius: var(--wizard-radius);
+  background: var(--wizard-color-surface);
+  color: var(--wizard-color-text);
+}
+
+.wizard-input:focus {
+  outline: 2px solid var(--wizard-color-primary);
+  outline-offset: 2px;
+}
+
+.wizard-text {
+  display: inline-block;
+  font-size: var(--wizard-font-size-md);
+  line-height: 1.5;
+  color: var(--wizard-color-text);
+}
+
+.wizard-card {
+  padding: 1.5rem;
+  border-radius: var(--wizard-radius);
+  background: var(--wizard-color-surface);
+  box-shadow: var(--wizard-shadow);
+  color: var(--wizard-color-text);
+}
+
+.wizard-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  color: var(--wizard-color-text);
+  font-size: var(--wizard-font-size-sm);
+}
+
+.wizard-modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(4, 4, 4, 0.55);
+}
+
+.wizard-modal {
+  width: min(100%, 42rem);
+  background: var(--wizard-color-surface);
+  border-radius: var(--wizard-radius);
+  box-shadow: var(--wizard-shadow);
+  color: var(--wizard-color-text);
+}
+
+.wizard-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+}
+
+.wizard-modal__close,
+.wizard-toast__close,
+.wizard-drawer__close {
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: 1.25rem;
+}
+
+.wizard-modal__content {
+  padding: 1.25rem 1.5rem 1.75rem;
+}
+
+.wizard-icon {
+  display: inline-flex;
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+.wizard-toast {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: min(100%, 28rem);
+  padding: 1rem 1.25rem;
+  border-radius: var(--wizard-radius);
+  background: var(--wizard-color-surface);
+  color: var(--wizard-color-text);
+  box-shadow: var(--wizard-shadow);
+}
+
+.wizard-drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: min(100%, 28rem);
+  display: flex;
+  flex-direction: column;
+  background: var(--wizard-color-surface);
+  box-shadow: var(--wizard-shadow);
+  color: var(--wizard-color-text);
+  padding: 1.5rem;
+}
+
+.wizard-data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.wizard-data-table th,
+.wizard-data-table td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(44, 34, 30, 0.12);
+}
+
+.wizard-data-table th {
+  text-align: left;
+  font-weight: 700;
+}
+
+.wizard-size-sm {
+  font-size: var(--wizard-font-size-sm);
+  min-height: var(--wizard-control-height-sm);
+}
+
+.wizard-size-md {
+  font-size: var(--wizard-font-size-md);
+  min-height: var(--wizard-control-height-md);
+}
+
+.wizard-size-lg {
+  font-size: var(--wizard-font-size-lg);
+  min-height: var(--wizard-control-height-lg);
+}

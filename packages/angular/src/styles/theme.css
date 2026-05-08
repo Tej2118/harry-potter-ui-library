@@ -1,0 +1,7 @@
+:root {
+  font-family: var(--wizard-font-body);
+}
+
+.wizard-text {
+  font-family: var(--wizard-font-display);
+}

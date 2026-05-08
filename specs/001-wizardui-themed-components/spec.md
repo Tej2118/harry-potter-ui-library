@@ -58,14 +58,15 @@ A design-conscious developer wants a complete wizard-themed component set with a
 
 ### Functional Requirements
 
-- **FR-001**: The library MUST provide a complete set of wizard-themed UI primitives and complex components, including buttons, inputs, modals, badges, typography, icons, cards, toasts, drawers, and data tables.
+- **FR-001**: The library MUST provide a complete set of wizard-themed UI primitives and complex components, including buttons, inputs, modals, badges, text/typography, icons, cards, toasts, drawers, and data tables.
 - **FR-002**: Each component MUST support four Hogwarts house themes (`gryffindor`, `slytherin`, `ravenclaw`, `hufflepuff`) plus a neutral `hogwarts` default theme.
 - **FR-003**: The library MUST expose the same prop names in React and the same `@Input()` names in Angular for matching component features, including theme variant, size, disabled state, and visual state.
 - **FR-004**: Developers MUST be able to compose UI using only package components and theme props without writing any custom CSS for standard component styling.
 - **FR-005**: Each component MUST support dark mode through CSS custom properties and theme tokens rather than JavaScript-based theme switches.
 - **FR-006**: The package MUST include a shared token set for colors, spacing, typography, and motion values to ensure consistent magical theming across both frameworks.
 - **FR-007**: The library MUST include documentation and Storybook stories demonstrating all four house themes, neutral default, interactive states, and dark mode.
-- **FR-008**: The component library MUST support a magical aesthetic inspired by Harry Potter and Hogwarts Legacy, while remaining consistent within each component and avoiding conflicting visual styles.
+- **FR-008**: The component library MUST support a magical aesthetic inspired by Harry Potter and Hogwarts Legacy, while remaining consistent within each component and avoiding conflicting visual styles. The aesthetic MUST rely on Hogwarts-era serif typography, token-driven palettes, and coherent illustrated iconography, with no incompatible art styles mixed within a single component.
+- **FR-009**: The library MUST deliver font assets through `@wizardui/fonts` with subsetting and `font-display: swap`.
 
 ### Key Entities *(include if feature involves data)*
 
@@ -82,10 +83,11 @@ A design-conscious developer wants a complete wizard-themed component set with a
 - **SC-003**: React and Angular adapters expose matching component APIs for theme, size, and disabled states, with parity validated by shared component test specs.
 - **SC-004**: The library includes documentation or stories covering each supported component in all theme variants and dark mode.
 - **SC-005**: Component defaults are accessible and meet WCAG 2.1 AA criteria for color contrast and interactive state support.
+- **SC-006**: Font assets are delivered from `@wizardui/fonts` with subsetting and `font-display: swap`.
 
 ## Assumptions
 
 - This feature focuses on library design, API parity, and theming rather than providing full application scaffolding.
-- Developers will install one framework-specific package (`@wizardui/react` or `@wizardui/angular`) plus the shared `@wizardui/tokens` package as needed.
+- Developers will install one framework-specific package (`@wizardui/react` or `@wizardui/angular`) plus the shared `@wizardui/tokens` package and the shared font package `@wizardui/fonts` as needed.
 - Standard application layout CSS is out of scope; the library must provide component styling but not app-level grid or layout utilities.
 - Magical visual aesthetics are delivered through token-driven theming, not through mixed or inconsistent art styles within a single component.

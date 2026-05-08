@@ -1,0 +1,58 @@
+:root {
+  --wizard-color-primary: #a41e3d;
+  --wizard-color-secondary: #f2c295;
+  --wizard-color-accent: #d4b76a;
+}
+
+[data-wizard-theme='gryffindor'] {
+  --wizard-color-primary: #a41e3d;
+  --wizard-color-secondary: #f2c295;
+  --wizard-color-surface: #fff5ef;
+}
+
+[data-wizard-theme='slytherin'] {
+  --wizard-color-primary: #1d4d3d;
+  --wizard-color-secondary: #7bb492;
+  --wizard-color-surface: #e8f3ed;
+}
+
+[data-wizard-theme='ravenclaw'] {
+  --wizard-color-primary: #1d4d72;
+  --wizard-color-secondary: #9fb8d3;
+  --wizard-color-surface: #eef3fb;
+}
+
+[data-wizard-theme='hufflepuff'] {
+  --wizard-color-primary: #cfa12c;
+  --wizard-color-secondary: #f4d38b;
+  --wizard-color-surface: #fff7e1;
+}
+
+[data-wizard-theme='hogwarts'] {
+  --wizard-color-primary: #4d3b2c;
+  --wizard-color-secondary: #7f6b52;
+  --wizard-color-surface: #faf6f0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --wizard-color-bg: #1f1a17;
+    --wizard-color-surface: #2d2825;
+    --wizard-color-text: #f4efe9;
+  }
+  [data-wizard-theme='gryffindor'] {
+    --wizard-color-surface: #3b1f1a;
+  }
+  [data-wizard-theme='slytherin'] {
+    --wizard-color-surface: #1f362f;
+  }
+  [data-wizard-theme='ravenclaw'] {
+    --wizard-color-surface: #1f2f45;
+  }
+  [data-wizard-theme='hufflepuff'] {
+    --wizard-color-surface: #3e2f14;
+  }
+  [data-wizard-theme='hogwarts'] {
+    --wizard-color-surface: #2f2a24;
+  }
+}

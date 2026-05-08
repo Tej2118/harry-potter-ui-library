@@ -1,0 +1,13 @@
+{
+  "name": "@wizardui/tokens",
+  "version": "0.1.0",
+  "private": false,
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "npm run build:ts && node ./scripts/build.js",
+    "build:ts": "tsc -p tsconfig.json"
+  }
+}

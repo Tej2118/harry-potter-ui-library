@@ -1,0 +1,18 @@
+@font-face {
+  font-family: 'Cinzel';
+  src: url('./fonts/cinzel-subset.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Parchment Serif';
+  src: url('./fonts/parchment-serif-subset.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --wizard-font-display: 'Cinzel', serif;
+  --wizard-font-body: 'Parchment Serif', serif;
+}
