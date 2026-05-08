@@ -1,7 +1,7 @@
 import React, { forwardRef } from 'react';
 import type { Size, ThemeVariant } from '../../types/theme';
 
-export interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
+export interface InputProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, 'size'> {
   variant?: ThemeVariant;
   size?: Size;
 }

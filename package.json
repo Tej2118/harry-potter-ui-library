@@ -34,9 +34,20 @@
     "prettier": "^3.0.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
+    "@angular/common": "^16.0.0",
+    "@angular/compiler": "^16.0.0",
+    "@angular/compiler-cli": "^16.0.0",
+    "@angular/core": "^16.0.0",
+    "@angular/forms": "^16.0.0",
+    "@angular/platform-browser": "^16.0.0",
+    "@angular/platform-browser-dynamic": "^16.0.0",
+    "@angular/router": "^16.0.0",
+    "@angular-devkit/build-angular": "^16.0.0",
+    "zone.js": "^0.13.0",
+    "rxjs": "^7.8.0",
     "ts-jest": "^29.0.0",
     "tslib": "^2.0.0",
-    "typescript": "^5.5.0",
+    "typescript": "^5.1.0",
     "svgo": "^3.0.0"
   }
 }
