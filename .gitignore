@@ -6,6 +6,8 @@ build/
 **/build/
 coverage/
 **/coverage/
+storybook-static/
+**/storybook-static/
 .vscode/
 .idea/
 .DS_Store

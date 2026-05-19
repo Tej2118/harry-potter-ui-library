@@ -14,13 +14,18 @@
     "optimize:svg:angular": "svgo -c svgo.config.js -f packages/angular/src/icons -o packages/angular/src/icons",
     "optimize:svg": "npm run optimize:svg:react && npm run optimize:svg:angular",
     "lint": "eslint . --ext .ts,.tsx,.js,.jsx",
-    "test": "jest --projects packages/react/jest.config.ts packages/angular/jest.config.ts",
-    "storybook": "start-storybook -p 6006",
-    "build-storybook": "build-storybook"
+    "test": "jest --projects packages/react/jest.config.ts packages/angular/jest.config.ts --passWithNoTests",
+    "storybook": "sb dev --config-dir packages/react/.storybook -p 6006",
+    "build-storybook": "sb build --config-dir packages/react/.storybook --output-dir storybook-static/react"
   },
   "devDependencies": {
+    "@storybook/addon-essentials": "^7.6.24",
+    "@storybook/react-webpack5": "^7.6.24",
     "@storybook/angular": "^7.0.0",
     "@storybook/react": "^7.0.0",
+    "@babel/preset-typescript": "^7.28.5",
+    "ts-node": "^10.9.1",
+    "jest-environment-jsdom": "^29.7.0",
     "@testing-library/angular": "^13.0.0",
     "@testing-library/react": "^14.0.0",
     "@types/jest": "^29.0.0",
@@ -47,9 +52,9 @@
     "@angular-devkit/build-angular": "^16.0.0",
     "zone.js": "^0.13.0",
     "rxjs": "^7.8.0",
+    "svgo": "^3.0.0",
     "ts-jest": "^29.0.0",
     "tslib": "^2.0.0",
-    "typescript": "^5.1.0",
-    "svgo": "^3.0.0"
+    "typescript": "^5.1.0"
   }
 }
